@@ -1,0 +1,41 @@
+{
+  "name": "awesome-nodejs",
+  "version": "1.0.0",
+  "description": "A curated list of delightful Node.js packages and resources",
+  "main": "index.js",
+  "bin": {
+    "awesome-nodejs": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "awesome",
+    "nodejs",
+    "node",
+    "list",
+    "curated",
+    "packages",
+    "resources"
+  ],
+  "author": "Sindre Sorhus",
+  "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/awesome-nodejs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sindresorhus/awesome-nodejs/issues"
+  },
+  "homepage": "https://github.com/sindresorhus/awesome-nodejs#readme",
+  "engines": {
+    "node": ">=12"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib/",
+    "readme.md"
+  ]
+}
