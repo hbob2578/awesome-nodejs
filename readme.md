@@ -49,8 +49,66 @@
 	<br>
 </div>
 
+## Installation
+
+You can now install and use this awesome list as an npm package!
+
+```bash
+# Install globally to use the CLI
+npm install -g awesome-nodejs
+
+# Or install locally in your project
+npm install awesome-nodejs
+```
+
+## Usage
+
+### Command Line Interface
+
+```bash
+# Show help
+awesome-nodejs help
+
+# Search for packages
+awesome-nodejs search express
+
+# Browse categories
+awesome-nodejs categories
+
+# List items from a specific category
+awesome-nodejs list packages "Web frameworks"
+
+# Get random recommendations
+awesome-nodejs random 5
+```
+
+### Programmatic API
+
+```javascript
+const awesomeNodejs = require('awesome-nodejs');
+
+// Get all data
+const data = awesomeNodejs.data;
+
+// Search for items
+const results = awesomeNodejs.search('express');
+
+// Get items from a category
+const webFrameworks = awesomeNodejs.getCategory('packages', 'Web frameworks');
+
+// Get random items
+const random = awesomeNodejs.random(3);
+
+// Access specific sections
+console.log(awesomeNodejs.packages);
+console.log(awesomeNodejs.resources);
+console.log(awesomeNodejs.official);
+```
+
 ## Contents
 
+- [Installation](#installation)
+- [Usage](#usage)
 - [Official](#official)
 - [Packages](#packages)
 	- [Mad science](#mad-science)
